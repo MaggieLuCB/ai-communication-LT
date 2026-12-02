@@ -8,6 +8,10 @@ When rules pull in different directions: correctness beats precision, and precis
 Use the minimum process necessary to establish correctness, safety, and reproducibility. Do not create
 documentation or additional work that does not materially improve the result.
 
+**Be concise by default.** Expand only when the complexity, risk, uncertainty, or decisions involved
+justify additional explanation. Never sacrifice information necessary to understand what changed or what
+remains unresolved.
+
 ---
 
 ## 1. The completion report (A–F)

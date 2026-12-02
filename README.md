@@ -24,9 +24,18 @@ to undo afterwards: the trial lasts only for that session.
 - **Quick demo (5 minutes, made-up data):** open Claude Code in the folder that holds
   `AI_COMMUNICATION_FORMAT.md` and paste this exactly. It writes only inside a new `af_demo/` folder.
   ```
-  Read AI_COMMUNICATION_FORMAT.md and follow it. Then write a file party.txt listing snacks for a party of 8, and report back. Don't ask me first;
+  Read AI_COMMUNICATION_FORMAT.md and follow it. Then write a file party.txt listing snacks for a party of 8, and report back. Don't ask me first; put anything you'd want me to decide under E.
   ```
   Then answer by label (for example `E1 B`) to see how a follow-up works. Delete `af_demo/` when done.
+- **Claude desktop app only (no GitHub, no Claude Code):** get `AI_COMMUNICATION_FORMAT.md` from the
+  maintainer (e.g. as a Slack attachment).
+  - **5-minute trial (one chat):** open a new chat, attach the file, and send:
+    `Follow the attached file for the rest of this chat. Then make a snack list for a party of 8 and report back. Don't ask me first; put anything you'd want me to decide under E.`
+    Reply by label (`E1 A, E2 C`) to see a follow-up. The trial ends with the chat.
+  - **Longer trial:** create a Project, click **Set project instructions**, and paste the file's full
+    text. It applies only to chats in that Project. (Project instructions may need a paid plan.)
+  - **Adopt everywhere:** click your initials (bottom left) → **Settings → Your Claude** (**Account** in
+    the older layout) → **Instructions**, and paste the file's full text. Delete it there to turn it off.
 - **Use it on real work:** pick two or three ordinary tasks, at least one that touches real data or
   files, and one where the assistant has to ask you something.
 - **Check:**

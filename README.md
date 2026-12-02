@@ -5,7 +5,7 @@ how to report its work back to you. This README is for people; the format file i
 
 ## What it gives you
 - Every turn that did work ends in the same six-part report (**A–F**), so you can skip the scroll-back.
-  Read A (what happened) and E (what needs your input) if nothing else.
+  Read A (what happened) and E (what needs your input) if feel lazy.
 - If the assistant overwrote, deleted, moved, or ran something against real data, that is the first line
   you read.
 - Small tasks get a three-line short form, not a six-part form.

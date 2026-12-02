@@ -1,6 +1,6 @@
 # A–F communication format: README
 
-`AI_COMMUNICATION_FORMAT.md` (in this folder) tells an AI coding assistant (Claude Code, Cursor, Copilot)
+`AI_COMMUNICATION_FORMAT_LT.md` (in this folder) tells an AI coding assistant (Claude Code, Cursor, Copilot)
 how to report its work back to you. This README is for people; the format file is for the assistant.
 
 ## What it gives you
@@ -19,15 +19,15 @@ how to report its work back to you. This README is for people; the format file i
 Trial it for a session or two before installing it, so you can see whether it suits how you work. Nothing
 to undo afterwards: the trial lasts only for that session.
 - **Start a trial:** open a new session and make this your first message:
-  `Read AI_COMMUNICATION_FORMAT.md (full path to your copy) and follow it for the rest of this session.`
+  `Read AI_COMMUNICATION_FORMAT_LT.md (full path to your copy) and follow it for the rest of this session.`
   This works the same in Claude Code, Cursor and Copilot.
 - **Quick demo (5 minutes, made-up data):** open Claude Code in the folder that holds
-  `AI_COMMUNICATION_FORMAT.md` and paste this exactly. It writes only inside a new `af_demo/` folder.
+  `AI_COMMUNICATION_FORMAT_LT.md` and paste this exactly. It writes only inside a new `af_demo/` folder.
   ```
-  Read AI_COMMUNICATION_FORMAT.md and follow it. Then write a file party.txt listing snacks for a party of 8, and report back. Don't ask me first; put anything you'd want me to decide under E.
+  Read AI_COMMUNICATION_FORMAT_LT.md and follow it. Then write a file party.txt listing snacks for a party of 8, and report back. Don't ask me first; put anything you'd want me to decide under E.
   ```
   Then answer by label (for example `E1 B`) to see how a follow-up works. Delete `af_demo/` when done.
-- **Claude desktop app only (no GitHub, no Claude Code):** get `AI_COMMUNICATION_FORMAT.md` from the
+- **Claude desktop app only (no GitHub, no Claude Code):** get `AI_COMMUNICATION_FORMAT_LT.md` from the
   maintainer (e.g. as a Slack attachment).
   - **5-minute trial (one chat):** open a new chat, attach the file, and send:
     `Follow the attached file for the rest of this chat. Then make a snack list for a party of 8 and report back. Don't ask me first; put anything you'd want me to decide under E.`
@@ -47,13 +47,13 @@ to undo afterwards: the trial lasts only for that session.
   feedback to the maintainer is welcome.
 
 ## How to install
-- **Claude Code:** copy `AI_COMMUNICATION_FORMAT.md` to `~/.claude/` and add this line at the top of
-  `~/.claude/CLAUDE.md`: `@~/.claude/AI_COMMUNICATION_FORMAT.md`
+- **Claude Code:** copy `AI_COMMUNICATION_FORMAT_LT.md` to `~/.claude/` and add this line at the top of
+  `~/.claude/CLAUDE.md`: `@~/.claude/AI_COMMUNICATION_FORMAT_LT.md`
 - **Other assistants (Cursor, Copilot):** paste the file's contents into the assistant's instructions file
   (e.g. `AGENTS.md`).
 
 ## Ownership and changes
-- The canonical copy is `/home/maggie_cartography_bio/ai-communication-format/AI_COMMUNICATION_FORMAT.md`. It
+- The canonical copy is `/home/maggie_cartography_bio/ai-communication-format/AI_COMMUNICATION_FORMAT_LT.md`. It
   always wins over any other copy. The folder is a git repo; `git log` shows every change and why.
 - Don't edit your local copy to change the shared standard. Send the proposed change to the maintainer,
   and pull updates from the canonical copy.

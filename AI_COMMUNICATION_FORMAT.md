@@ -5,6 +5,9 @@ reports, which follow their own structure. Below, "you" means the person the ass
 
 When rules pull in different directions: correctness beats precision, and precision beats brevity.
 
+Use the minimum process necessary to establish correctness, safety, and reproducibility. Do not create
+documentation or additional work that does not materially improve the result.
+
 ---
 
 ## 1. The completion report (A–F)

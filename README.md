@@ -53,11 +53,20 @@ to undo afterwards: the trial lasts only for that session.
   (e.g. `AGENTS.md`).
 
 ## Ownership and changes
-- The canonical copy is `/home/maggie_cartography_bio/ai-communication-format/AI_COMMUNICATION_FORMAT_LT.md`. It
-  always wins over any other copy. The folder is a git repo; `git log` shows every change and why.
-- Don't edit your local copy to change the shared standard. Send the proposed change to the maintainer,
-  and pull updates from the canonical copy.
-- Keep fixed: the A–F letters and their order, the status words, decisions-only-in-E, and the label
-  format. The value comes from these being identical for everyone.
-- Fine to add on top, in your own `CLAUDE.md`: where your checkpoints and decisions are recorded (e.g.
-  `RESUME.md`, `DECISIONS.md`), project-specific rules, and stricter validation gates.
+## Copyright (c) 2026 Maggie Lu. All rights reserved.
+
+Permission is granted to download, copy, and use the original, unmodified materials in this repository for personal evaluation and internal, non-commercial use.
+
+You may use the communication format with AI coding assistants, including Claude Code, Cursor, and GitHub Copilot.
+
+You may not, without prior written permission:
+
+- Publish or redistribute modified versions of these materials.
+- Republish or commercially distribute the materials as a standalone product.
+- Present modified or derivative versions as the official release of this project.
+
+The author retains all copyright and ownership rights. The official version is maintained exclusively in this repository.
+
+For other permissions, contact the repository maintainer.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

@@ -15,6 +15,22 @@ how to report its work back to you. This README is for people; the format file i
 - Questions arrive with options, a recommendation, and a default (always "do nothing" for anything that
   can't be undone), so the assistant can keep working while you decide.
 
+## Try it before you adopt it
+Trial it for a session or two before installing it, so you can see whether it suits how you work. Nothing
+to undo afterwards: the trial lasts only for that session.
+- **Start a trial:** open a new session and make this your first message:
+  `Read AI_COMMUNICATION_FORMAT.md (full path to your copy) and follow it for the rest of this session.`
+  This works the same in Claude Code, Cursor and Copilot.
+- **Use it on real work:** pick two or three ordinary tasks, at least one that touches real data or
+  files, and one where the assistant has to ask you something.
+- **Check:**
+  - Can you tell what happened and what needs your input from A and E alone?
+  - Is the short form short enough on small tasks?
+  - Is it easy to answer by label (`E1 A`)?
+  - Do the reports feel too long for the way you work?
+- **Then decide:** if it helps, install it (below). If not, start a new session; it's gone. Either way,
+  feedback to the maintainer is welcome.
+
 ## How to install
 - **Claude Code:** copy `AI_COMMUNICATION_FORMAT.md` to `~/.claude/` and add this line at the top of
   `~/.claude/CLAUDE.md`: `@~/.claude/AI_COMMUNICATION_FORMAT.md`

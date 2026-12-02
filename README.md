@@ -24,11 +24,7 @@ to undo afterwards: the trial lasts only for that session.
 - **Quick demo (5 minutes, made-up data):** open Claude Code in the folder that holds
   `AI_COMMUNICATION_FORMAT.md` and paste this exactly. It writes only inside a new `af_demo/` folder.
   ```
-  Read AI_COMMUNICATION_FORMAT.md and follow it for the rest of this session. Then: in a new folder
-  af_demo/, make a small CSV of made-up expression values (6 genes x 4 samples, 2 control and
-  2 treated, with one obvious outlier sample), write a short script that normalizes the values
-  and flags outlier samples, run it, and report back. Don't ask me anything before starting:
-  choose sensible defaults, and put anything you'd want me to decide under E.
+  Read AI_COMMUNICATION_FORMAT.md and follow it. Then write a file party.txt listing snacks for a party of 8, and report back. Don't ask me first;
   ```
   Then answer by label (for example `E1 B`) to see how a follow-up works. Delete `af_demo/` when done.
 - **Use it on real work:** pick two or three ordinary tasks, at least one that touches real data or
